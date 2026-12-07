@@ -1,0 +1,18 @@
+Module 1: Machine Learning Foundations
+- Supervised Learning
+- Unsupervised Learning
+- Model Evaluation & Overfitting
+- Regularization (L1 and L2)
+
+Module 2: Neural Networks & Deep Learning
+- Perceptron & Multilayer Perceptrons
+- Activation Functions (ReLU, Sigmoid, Softmax)
+- Backpropagation & Gradient Descent Optimization
+- Convolutional Neural Networks (CNNs)
+
+Module 3: Natural Language Processing & Transformers
+- Word Embeddings and Vector Representations
+- Attention Mechanisms & Self-Attention
+- Transformer Architectures (BERT, GPT)
+- Retrieval-Augmented Generation (RAG) Systems
+

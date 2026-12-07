@@ -1,0 +1,25 @@
+# Section: Machine Learning Foundations
+
+Supervised learning algorithms build mathematical models of sets of data that contain both inputs and desired outputs. Classification algorithms predict discrete class labels, whereas regression predicts continuous numeric values.
+
+## Model Evaluation and Overfitting
+Overfitting occurs when a machine learning model learns the training data too well, capturing noise and statistical fluctuations rather than the underlying generalizable distribution. An overfitted model exhibits high variance, performing exceptionally well on training data but poorly on unseen test data.
+
+Regularization techniques are used to prevent overfitting by penalizing large model weights. L1 Regularization (Lasso) adds the sum of absolute values of weights to the loss function and encourages feature sparsity. L2 Regularization (Ridge) adds the sum of squared weights and shrinks weights toward zero without necessarily setting them strictly to zero.
+
+# Section: Neural Networks & Deep Learning
+
+Multilayer Perceptrons (MLPs) consist of an input layer, one or more hidden layers, and an output layer. Non-linear activation functions such as the Rectified Linear Unit (ReLU) allow networks to learn complex non-linear decision boundaries.
+
+## Backpropagation Algorithm
+Backpropagation is the primary algorithm used to train neural networks. It systematically applies the calculus chain rule to calculate the partial derivatives (gradients) of the objective loss function with respect to every weight in the network. Optimization algorithms like Stochastic Gradient Descent (SGD) and Adam then update the network parameters in the opposite direction of the gradient to minimize the loss.
+
+Convolutional Neural Networks (CNNs) utilize spatial convolution filters and pooling layers to capture translation-invariant patterns, making them the standard architecture for image processing.
+
+# Section: Natural Language Processing & Transformers
+
+Word embeddings map lexical tokens into continuous dense vector spaces where semantically similar words are positioned closer together.
+
+## Retrieval-Augmented Generation (RAG)
+Retrieval-Augmented Generation (RAG) combines semantic retrieval from an authoritative external knowledge base with generative large language models. In a strict RAG architecture, retrieval and generation are strictly segregated. Relevant source passages are retrieved via vector similarity search, and generation is strictly constrained to the retrieved context excerpts, guaranteeing grounded, verifiable citations and eliminating hallucinations.
+

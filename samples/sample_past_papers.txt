@@ -1,0 +1,7 @@
+Q1. What is overfitting in machine learning, and how does L2 Regularization mitigate it?
+Q2. Explain the mathematical principle underlying the backpropagation algorithm using the chain rule.
+Q3. Compare Supervised Learning classification tasks with regression tasks.
+Q4. Describe the role of activation functions in multilayer perceptrons, focusing on the ReLU function.
+Q5. Explain how Retrieval-Augmented Generation (RAG) solves large language model hallucinations through strict excerpt grounding.
+Q6. How does L1 Regularization promote feature sparsity compared to L2 Regularization?
+
