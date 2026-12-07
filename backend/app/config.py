@@ -31,11 +31,12 @@ class Settings:
         if origin.strip()
     ]
     
-    # Storage Paths
+    # Storage Paths (defaults to local ./data; set DATA_DIR=/var/data on Render)
     BASE_DIR: str = BASE_DIR
-    UPLOAD_DIR: str = os.path.join(BASE_DIR, "data", "uploads")
-    CHROMA_DIR: str = os.path.join(BASE_DIR, "data", "chromadb")
-    SQLITE_URL: str = f"sqlite:///{os.path.join(BASE_DIR, 'data', 'gapfinder.db')}"
+    DATA_DIR: str = os.getenv("DATA_DIR", os.path.join(BASE_DIR, "data"))
+    UPLOAD_DIR: str = os.getenv("UPLOAD_DIR", os.path.join(DATA_DIR, "uploads"))
+    CHROMA_DIR: str = os.getenv("CHROMA_DIR", os.path.join(DATA_DIR, "chromadb"))
+    SQLITE_URL: str = os.getenv("SQLITE_URL", f"sqlite:///{os.path.join(DATA_DIR, 'gapfinder.db')}")
     
     # LLM & Embeddings
     # Accepts GEMINI_API_KEY or GOOGLE_API_KEY
@@ -53,6 +54,6 @@ class Settings:
 settings = Settings()
 
 # Ensure folders exist
+os.makedirs(settings.DATA_DIR, exist_ok=True)
 os.makedirs(settings.UPLOAD_DIR, exist_ok=True)
 os.makedirs(settings.CHROMA_DIR, exist_ok=True)
-os.makedirs(os.path.join(settings.BASE_DIR, "data"), exist_ok=True)

@@ -2,13 +2,20 @@ services:
   - type: web
     name: gapfinder-ai-backend
     runtime: python
+    plan: starter
     rootDir: backend
     buildCommand: pip install -r requirements.txt
     startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
     healthCheckPath: /api/system/status
+    disk:
+      name: gapfinder-data
+      mountPath: /var/data
+      sizeGB: 1
     envVars:
       - key: ENV
         value: production
+      - key: DATA_DIR
+        value: /var/data
       - key: SECRET_KEY
         generateValue: true
       - key: GEMINI_API_KEY
